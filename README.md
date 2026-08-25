@@ -1,9 +1,3 @@
- (cd "$(git rev-parse --show-toplevel)" && git apply --3way <<'EOF' 
-diff --git a/README.md b/README.md
-index 7d8f6585ca1539d0f30badc7108a60785a209933..9898c4f464377e182384ab275e39a8bfb98825a2 100644
---- a/README.md
-+++ b/README.md
-@@ -1,3 +1,7 @@
 -# Dddd
 +# 검 강화소
  
@@ -13,6 +7,3 @@ index 7d8f6585ca1539d0f30badc7108a60785a209933..9898c4f464377e182384ab275e39a8bf
 +## 실행
 +
 +`index.html` 파일을 브라우저에서 열어 플레이하세요.
- 
-EOF
-)
